@@ -59,7 +59,8 @@
 
 ### 方式一：安装包（推荐给同事）
 
-下载 `本末M6_485上位机_安装程序_v1.3.0.exe`，双击 → 允许管理员权限 → 一路下一步。
+到 [**Releases**](https://github.com/Running-sun/benmo-m6-485-host/releases/latest) 下载
+`M6-485-Host-Setup-v1.3.0.exe`，双击 → 允许管理员权限 → 一路下一步。
 装完桌面和开始菜单都有图标，卸载走「应用和功能」即可。
 
 > 首次运行 Windows 可能弹「已保护你的电脑」（SmartScreen）。点 **更多信息 → 仍要运行** 即可，
@@ -67,7 +68,8 @@
 
 ### 方式二：绿色版
 
-下载 `本末M6_485上位机_绿色版_v1.3.0.zip`，解压到任意目录，双击里面的 `本末M6_485上位机.exe`。
+到 [**Releases**](https://github.com/Running-sun/benmo-m6-485-host/releases/latest) 下载
+`M6-485-Host-Portable-v1.3.0.zip`，解压到任意目录，双击里面的 `本末M6_485上位机.exe`。
 免安装，拷 U 盘就能带走。
 
 ### 方式三：源码运行
