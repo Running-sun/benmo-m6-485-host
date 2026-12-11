@@ -1,0 +1,345 @@
+﻿M6 212电机.zip	72705538
+M0601A_111\M0601A_111.png	129104
+M0601A_111\建模\M0601A_111.SLDASM	26862
+M0601A_111\调试\1、3D模型\M0601C_411.STEP	22405558
+M0601A_111\调试\2、产品规格书\CP.BM.000021 M0601C_411  带轮胎外形图.PDF	272618
+M0601A_111\调试\2、产品规格书\M0601C_411 电机参数 规格书-V1-通用版本.pdf	1345076
+M0601A_111\调试\3、使用参考资料\M0601C 电机使用参考_20240613.pdf	1367808
+M0601A_111\调试\3、使用参考资料\UartAssist.cfg	1425
+M0601A_111\调试\3、使用参考资料\UartAssist.exe	631808
+M0601A_111\调试\3、使用参考资料\代码例程.txt	68
+M0601A_111\调试\3、使用参考资料\数据换算公式.xlsx	23675
+M0603B_222\微信图片_20260615164153_229_2.jpg	197202
+M0603B_222\微信图片_20260615164154_230_2.jpg	226684
+M0603B_222\微信图片_20260615164155_231_2.jpg	281925
+M0603B_222\微信图片_20260615164156_232_2.jpg	318024
+M0603B_222\微信图片_20260615164157_233_2.jpg	307595
+M0603B_222\微信图片_20260615164158_234_2.jpg	226240
+M0603B_222\微信图片_20260615164159_235_2.jpg	263670
+M0603B_222\微信图片_20260615164200_236_2.jpg	379676
+M0603B_222\微信图片_20260615164201_237_2.png	197544
+M0603B_222\微信图片_20260615164201_238_2.jpg	32262
+M0603B_222\微信图片_20260615164202_239_2.png	162373
+M0603B_222\微信图片_20260615164204_240_2.png	162373
+M0603B_222\微信图片_20260615164205_241_2.png	558143
+M0603B_222\微信图片_20260615164206_242_2.jpg	22544
+M0603B_222\微信图片_20260615164206_243_2.jpg	52878
+M0603B_222\微信图片_20260615164207_244_2.jpg	51214
+M0603B_222\微信图片_20260615164208_245_2.png	371308
+M0603B_222\微信图片_20260615164210_246_2.png	2074485
+M6 212电机\Datasheet\M6 212规格书.pdf	774056
+M6 212电机\Hardware\LOGO M0601C_212 外形图V1.0.SLDPRT	410073
+M6 212电机\Hardware\M0601C_111 外形图V2.0.STEP	4506064
+M6 212电机\Hardware\M0601C_212 外形图V1.0.SLDASM	824422
+M6 212电机\Hardware\M0601C_212 外形图V1.0.SLDPRT	1366344
+M6 212电机\Hardware\M0601C_212 外形图V1.0.zip	808699
+M6 212电机\驱动Software\motor-driver-examples.zip	68539097
+M6 212电机\驱动Software\485Communication\crc.py	1533
+M6 212电机\驱动Software\485Communication\demo.py	1254
+M6 212电机\驱动Software\485Communication\motor.py	890
+M6 212电机\驱动Software\485Communication\test_usart.py	2681
+M6 212电机\驱动Software\485Communication\usart.py	2977
+M6 212电机\驱动Software\485Communication\.idea\.gitignore	50
+M6 212电机\驱动Software\485Communication\.idea\.name	7
+M6 212电机\驱动Software\485Communication\.idea\485.iml	291
+M6 212电机\驱动Software\485Communication\.idea\misc.xml	188
+M6 212电机\驱动Software\485Communication\.idea\modules.xml	265
+M6 212电机\驱动Software\485Communication\.idea\workspace.xml	2604
+M6 212电机\驱动Software\485Communication\.idea\inspectionProfiles\profiles_settings.xml	174
+M6 212电机\驱动Software\485Communication\__pycache__\crc.cpython-39.pyc	1879
+M6 212电机\驱动Software\485Communication\__pycache__\usart.cpython-38.pyc	3501
+M6 212电机\驱动Software\485Communication\__pycache__\usart.cpython-39.pyc	3418
+M6 212电机\驱动Software\motor-driver-examples\M0602C\.mxproject	6584
+M6 212电机\驱动Software\motor-driver-examples\M0602C\M0602C_SampleCode.ioc	4452
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Makefile	5095
+M6 212电机\驱动Software\motor-driver-examples\M0602C\README.md	3999
+M6 212电机\驱动Software\motor-driver-examples\M0602C\startup_stm32f103xb.s	9896
+M6 212电机\驱动Software\motor-driver-examples\M0602C\STM32F103C8Tx_FLASH.ld	5731
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Inc\gpio.h	2145
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Inc\main.h	1933
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Inc\stm32f1xx_hal_conf.h	15336
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Inc\stm32f1xx_it.h	1890
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Inc\usart.h	2155
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Src\gpio.c	3205
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Src\main.c	6562
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Src\stm32f1xx_hal_msp.c	2235
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Src\stm32f1xx_it.c	5521
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Src\system_stm32f1xx.c	14751
+M6 212电机\驱动Software\motor-driver-examples\M0602C\Core\Src\usart.c	6525
+别人的资料\f335e166-4e70-4586-a4f3-04e7fe94beda.pdf	1163694
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1).zip	4450924
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理.zip	1632879
+别人的资料\本末M6修改固件刷机去保护方法\电机固件刷入操作.docx	1015550
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理\modified.bin	18616
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理\setup.exe	555008
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理\SetupDDTAlpha.msi	597504
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理\电机固件刷入操作.docx	1132732
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理\这里这个modified-bin固件不是最终版，我禁用了所有保护	0
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\01a_no_temperature.bin	18616
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\setup.exe	555008
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\SetupDDTAlpha.msi	597504
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\电机固件刷入操作.docx	1015550
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\M0601C_111资料0607\2、产品规格书\M0601C_111 电机参数 规格书-V1-通用版本.pdf	1465536
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\M0601C_111资料0607\4、使用参考资料\M0601C 电机使用参考_20240613.pdf	1367808
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\M0601C_111资料0607\4、使用参考资料\UartAssist.cfg	2219
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\M0601C_111资料0607\4、使用参考资料\UartAssist.exe	631808
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\M0601C_111资料0607\4、使用参考资料\代码例程.txt	68
+别人的资料\本末M6修改固件刷机去保护方法\改电机方案整理(1)\改电机方案整理\M0601C_111资料0607\4、使用参考资料\数据换算公式.xlsx	23675
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐).rar	565549
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一).rar	276552938
+别人的资料\本末科技M6电机\官方资料 M0602C_112.rar	3690311
+别人的资料\本末科技M6电机\通信协议.xlsx	79835
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\DDT电机调试上位机.aliases	39
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\DDT电机调试上位机.lvlps	484
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\DDT电机调试上位机.lvproj	25005
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\favicon.ico	16958
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\Main.vi	142388
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\controls\串口数据.ctl	4673
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\controls\串口配置.ctl	7161
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\controls\配置.ctl	14201
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_access_task_data.png	4599
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_bundle_new_button_ref.png	2426
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_convert_variant.png	4237
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_create_two_queues.png	23995
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_disable_new_button.png	5330
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_enqueue_generic_message.png	3505
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_enqueue_message_with_data.png	2210
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_enqueue_priority_message.png	1950
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_exit_message.png	591
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_message_queue_wire.png	3743
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_new_message_diagram.png	45081
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_new_task_loop.png	12030
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_new_task_typedef.png	2932
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_open_msg_queue_typedef.png	10473
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_qmh_ignore_errors.png	5499
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_queued_message_handler.gif	96748
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_stop_new_mhl.png	6852
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_stop_task.png	6297
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_ui_data.png	2352
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\loc_value_change_event.png	10148
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\noloc_note.png	563
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\noloc_tip.png	1055
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\documentation\Queued Message Handler Documentation.html	36262
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Check Loop Error.vi	22784
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\CRC.vi	8483
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\CRC32_MPEG2.vi	20887
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\CRC8.vi	12628
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\CRC校验输出.vi	13763
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Error Handler - Event Handling Loop.vi	23635
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Error Handler - Message Handling Loop.vi	24533
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Make_CRC.vi	15036
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Set Enable State on Multiple Controls.vi	16693
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\串口数据提取.vi	11896
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\串口数据提取方法2.vi	11873
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\双8位转数值.vi	14943
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\双8位转数值直接输出.vi	13859
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\四字节转浮点数.vi	10786
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\数值转双8位直接输出.vi	13315
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\正常反馈.vi	16508
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\获取其他反馈.vi	16384
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\All Message Queues.ctl	12723
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Create All Message Queues.vi	23165
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Dequeue Message.vi	18675
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Enqueue Message (Array).vi	23443
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Enqueue Message (Single).vi	20584
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Enqueue Message.vi	8995
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Message Cluster.ctl	12176
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Message Queue.lvlib	16631
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\Message Queue\Obtain Message Queue.vi	17292
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\User Event - Stop\Create User Event - Stop.vi	16828
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\User Event - Stop\Destroy User Event - Stop.vi	15937
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\User Event - Stop\Fire User Event - Stop.vi	16818
+别人的资料\本末科技M6电机\上位机Labview源码(可二次开发-推荐)\DDT电机调试上位机\support\User Event - Stop\User Event - Stop.lvlib	15979
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\DDT电机调试上位机安装程序.exe	5455360
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\DDT电机调试上位机安装程序.ini	27538
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\nidist.id	333
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\customResource2052.dll	2122752
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\merged.cab	767298
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nires2052.dll	224016
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nistdtrans0007.mst	45056
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nistdtrans0012.mst	45056
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nistdtrans0017.mst	40960
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nistdtrans0018.mst	36864
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nistdtrans2052.mst	32768
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\nistdtransbase.mst	20480
+别人的资料\本末科技M6电机\上位机安装包(源码或安装包二选一)\Volume\supportfiles\updateInfo.xml	40432
+别人的资料\本末科技M6电机\官方资料 M0602C_112\1、3D模型\M0602C_112 .STEP	2737288
+别人的资料\本末科技M6电机\官方资料 M0602C_112\2、产品规格书\M0602C_112 电机参数 规格书-V1通用版本.pdf	1435775
+别人的资料\本末科技M6电机\官方资料 M0602C_112\3、使用参考资料\M6 电机使用参考_20230523.pdf	1725498
+别人的资料\本末科技M6电机\官方资料 M0602C_112\3、使用参考资料\UartAssist.cfg	249
+别人的资料\本末科技M6电机\官方资料 M0602C_112\3、使用参考资料\UartAssist.exe	631808
+别人的资料\本末科技M6电机\官方资料 M0602C_112\3、使用参考资料\代码例程.txt	68
+别人的资料\本末科技M6电机\官方资料 M0602C_112\3、使用参考资料\数据换算公式.xlsx	23675
+本末电机资料\M0601A_111.pdf	2154700
+本末电机资料\M6 212电机.zip	72705538
+本末电机资料\motor-driver-examples-main.zip	36279386
+本末电机资料\M0601C_111资料0607\1、3D模型\M0601C_111实体.STEP	4506064
+本末电机资料\M0601C_111资料0607\2、产品规格书\M0601C_111 电机参数 规格书-V1-通用版本.pdf	1465536
+本末电机资料\M0601C_111资料0607\4、使用参考资料\M0601C 电机使用参考_20240613.pdf	1367808
+本末电机资料\M0601C_111资料0607\4、使用参考资料\UartAssist.cfg	2219
+本末电机资料\M0601C_111资料0607\4、使用参考资料\UartAssist.exe	631808
+本末电机资料\M0601C_111资料0607\4、使用参考资料\代码例程.txt	68
+本末电机资料\M0601C_111资料0607\4、使用参考资料\数据换算公式.xlsx	23675
+本末电机资料\M0601C_411资料0607\1、3D模型\M0601C_411.3mf	4258061
+本末电机资料\M0601C_411资料0607\1、3D模型\M0601C_411.STEP	22405558
+本末电机资料\M0601C_411资料0607\2、产品规格书\CP.BM.000021 M0601C_411  带轮胎外形图.PDF	272618
+本末电机资料\M0601C_411资料0607\2、产品规格书\M0601C_411 电机参数 规格书-V1-通用版本.pdf	1345076
+本末电机资料\M0601C_411资料0607\3、使用参考资料\M0601C 电机使用参考_20240613.pdf	1367808
+本末电机资料\M0601C_411资料0607\3、使用参考资料\UartAssist.cfg	1165
+本末电机资料\M0601C_411资料0607\3、使用参考资料\UartAssist.exe	631808
+本末电机资料\M0601C_411资料0607\3、使用参考资料\代码例程.txt	68
+本末电机资料\M0601C_411资料0607\3、使用参考资料\数据换算公式.xlsx	23675
+本末电机资料\M0602C_112资料0607\1、3D模型\M0602C_112 .STEP	2737288
+本末电机资料\M0602C_112资料0607\2、产品规格书\M0602C_112 电机参数 规格书-V1通用版本.pdf	1435775
+本末电机资料\M0602C_112资料0607\3、使用参考资料\M6 电机使用参考_20230523.pdf	1725498
+本末电机资料\M0602C_112资料0607\3、使用参考资料\UartAssist.cfg	1165
+本末电机资料\M0602C_112资料0607\3、使用参考资料\UartAssist.exe	631808
+本末电机资料\M0602C_112资料0607\3、使用参考资料\代码例程.txt	68
+本末电机资料\M0602C_112资料0607\3、使用参考资料\数据换算公式.xlsx	23675
+本末电机资料\M0603A_111资料0508\1、3D模型\M0603A_111_3d.STEP	2109230
+本末电机资料\M0603A_111资料0508\2、产品规格书\M0603A_111 电机参数 规格书_通用.pdf	1630704
+本末电机资料\M0603A_111资料0508\3、使用参考资料\M0603A 电机使用参考_202301130.pdf	1735495
+本末电机资料\M0603A_111资料0508\3、使用参考资料\M0603A快速使用.pdf	302640
+本末电机资料\M0603A_111资料0508\3、使用参考资料\M63A快捷指令集.cfg	972
+本末电机资料\M0603A_111资料0508\3、使用参考资料\UartAssist.cfg	1065
+本末电机资料\M0603A_111资料0508\3、使用参考资料\UartAssist.exe	631808
+本末电机资料\M0603A_111资料0508\3、使用参考资料\单线串口调试器PCBA.pdf	1030428
+本末电机资料\M0603A_111资料0508\4、转接板\08B45A84-33EE-4682-9209-7097702870ED.png	261665
+本末电机资料\M0603A_111资料0508\4、转接板\单线串口调试器PCBA.pdf	1030428
+本末电机资料\M0603A_411资料0607\1、3D模型\M0603A_411 外形图.STEP	36856810
+本末电机资料\M0603A_411资料0607\2、产品规格书\M0603A_411 外形图.PDF	468291
+本末电机资料\M0603A_411资料0607\2、产品规格书\M0603A_411 电机参数 规格书_240424.pdf	1581166
+本末电机资料\M0603A_411资料0607\3、使用参考资料\M0603A 电机使用参考_202301130.pdf	1735495
+本末电机资料\M0603A_411资料0607\3、使用参考资料\M0603A快速使用.pdf	302640
+本末电机资料\M0603A_411资料0607\3、使用参考资料\M63A快捷指令集.cfg	972
+本末电机资料\M0603A_411资料0607\3、使用参考资料\UartAssist.exe	631808
+本末电机资料\M0603A_411资料0607\3、使用参考资料\单线串口调试器PCBA.pdf	1030428
+本末电机资料\M0603B_222资料\M0603B_222 电机本体(1).STEP	13482870
+本末电机资料\M0603B_222资料\M0603B_222（L）电机参数 规格书-V2.1 扁位轴版-长线线长-24.6.20 - 副本.pdf	2772108
+本末电机资料\M0603C_111资料0621\1、3D模型\M0603C_111.STEP	11035148
+本末电机资料\M0603C_111资料0621\2、产品规格书\M0603C_111 电机参数 规格书-V1.1通用版本-串口版.pdf	905641
+本末电机资料\M0603C_111资料0621\3、使用参考资料\M0603C 电机使用参考_202301122.pdf	1443996
+本末电机资料\M0603C_111资料0621\3、使用参考资料\UartAssist.cfg	934
+本末电机资料\M0603C_111资料0621\3、使用参考资料\UartAssist.exe	631808
+本末电机资料\M0603C_211资料0607\1、3D模型\M0603C_211 外形图 2024年4月20日.STEP	72711948
+本末电机资料\M0603C_211资料0607\2、产品规格书\CP.ZM.000009 M0603C_211轮毂电机 外形图.PDF	420693
+本末电机资料\M0603C_211资料0607\2、产品规格书\M0603C_211 电机参数 规格书-V1.2通用版本-串口版.pdf	1126890
+本末电机资料\M0603C_211资料0607\3、使用参考资料\M0603C 电机使用参考_202301122.pdf	1443996
+本末电机资料\M0603C_211资料0607\3、使用参考资料\UartAssist.cfg	934
+本末电机资料\M0603C_211资料0607\3、使用参考资料\UartAssist.exe	631808
+本末电机资料\M1502D_133资料0718\1、3D模型\M1502D_133 电机总成.STEP	3298572
+本末电机资料\M1502D_133资料0718\2、产品规格书\M1502D_133 电机参数 规格书-1.6 通用版.pdf	1287159
+本末电机资料\M1502D_133资料0718\3、使用参考资料\M1502D电机使用参考_20230523.pdf	2031212
+本末电机资料\M1502D_133资料0718\3、使用参考资料\代码例程.txt	68
+本末电机资料\M1502D_133资料0718\3、使用参考资料\十进制转十六进制.xlsx	19293
+本末电机资料\M1502D_233资料0718\1、3D模型\M1502D_233 电机总成.STEP	18345268
+本末电机资料\M1502D_233资料0718\2、产品规格书\M1502D_233 电机参数 规格书-1.6 通用版.pdf	1383681
+本末电机资料\M1502D_233资料0718\3、使用参考资料\M1502D电机使用参考_20230523.pdf	2031212
+本末电机资料\M1502D_233资料0718\3、使用参考资料\代码例程.txt	68
+本末电机资料\M1502D_233资料0718\3、使用参考资料\十进制转十六进制.xlsx	19293
+本末电机资料\M1502E_111&211资料0524\1、3D模型\M1502D_211 带轮胎.STEP	18345268
+本末电机资料\M1502E_111&211资料0524\1、3D模型\M1502E_111 不带轮胎.STEP	2174804
+本末电机资料\M1502E_111&211资料0524\2、产品规格书\BM.XJ.AC00002.01-轮胎1-受控2021.5.31.pdf	292432
+本末电机资料\M1502E_111&211资料0524\2、产品规格书\M1502E_111 电机参数 规格书 22.6.20.pdf	1851808
+本末电机资料\M1502E_111&211资料0524\3、使用参考资料\M1502E111电机轮胎安装参考_20240507.pdf	673544
+本末电机资料\M1502E_111&211资料0524\3、使用参考资料\M1502E电机使用参考_20240524.pdf	1940983
+本末电机资料\M1502E_111&211资料0524\3、使用参考资料\M1502E电机快速使用步骤_20240423.pdf	915950
+本末电机资料\M1505A_222资料0524\1、3D模型\M1505A_222 外形图模型_外发.STEP	37509311
+本末电机资料\M1505A_222资料0524\2、产品规格书\M1505A_222电机规格书 - V1.2 24.5.24.pdf	1793749
+本末电机资料\M1505A_222资料0524\3、使用参考资料\M1505A&B电机使用参考_20240529.pdf	2393308
+本末电机资料\M1505A_222资料0524\3、使用参考资料\M1505A&B电机快速使用步骤_20240529.pdf	1264343
+本末电机资料\M1505B_111资料0625\1、3D模型\M1505B_111 外形图模型.STEP	34820371
+本末电机资料\M1505B_111资料0625\2、产品规格书\M1505B_111电机规格书 - V1.1 24.6.19.pdf	1800416
+本末电机资料\M1505B_111资料0625\3、使用参考资料\M1505A&B电机使用参考_20240529.pdf	2393308
+本末电机资料\M1505B_111资料0625\3、使用参考资料\M1505A&B电机快速使用步骤_20240529.pdf	1264343
+本末电机资料\M6 212电机\Datasheet\M6 212规格书.pdf	774056
+本末电机资料\M6 212电机\Hardware\LOGO M0601C_212 外形图V1.0.SLDPRT	410073
+本末电机资料\M6 212电机\Hardware\M0601C_111 外形图V2.0.STEP	4506064
+本末电机资料\M6 212电机\Hardware\M0601C_212 外形图V1.0.SLDASM	824422
+本末电机资料\M6 212电机\Hardware\M0601C_212 外形图V1.0.SLDPRT	1366344
+本末电机资料\M6 212电机\Hardware\SNi8lTSu.zip	346393
+本末电机资料\M6 212电机\Hardware\SVM3O2mS.zip	181333
+本末电机资料\M6 212电机\Hardware\SNi8lTSu\M0601C_212 外形图V1.0.sldprt	883200
+本末电机资料\M6 212电机\Hardware\SVM3O2mS\LOGO M0601C_212 外形图V1.0.sldprt	503296
+本末电机资料\M6 212电机\驱动Software\motor-driver-examples.zip	68539097
+本末电机资料\M6 212电机\驱动Software\485Communication\crc.py	1533
+本末电机资料\M6 212电机\驱动Software\485Communication\demo.py	1254
+本末电机资料\M6 212电机\驱动Software\485Communication\motor.py	890
+本末电机资料\M6 212电机\驱动Software\485Communication\test_usart.py	2681
+本末电机资料\M6 212电机\驱动Software\485Communication\usart.py	2977
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\.gitignore	50
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\.name	7
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\485.iml	291
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\misc.xml	188
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\modules.xml	265
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\workspace.xml	2604
+本末电机资料\M6 212电机\驱动Software\485Communication\.idea\inspectionProfiles\profiles_settings.xml	174
+本末电机资料\M6 212电机\驱动Software\485Communication\__pycache__\crc.cpython-39.pyc	1879
+本末电机资料\M6 212电机\驱动Software\485Communication\__pycache__\usart.cpython-39.pyc	3418
+本末电机资料\motor-driver-examples-main\.gitignore	6
+本末电机资料\motor-driver-examples-main\LICENSE	11365
+本末电机资料\motor-driver-examples-main\README.md	1383
+本末电机资料\motor-driver-examples-main\.github\workflows\ci.yml	553
+本末电机资料\motor-driver-examples-main\M0602C\.mxproject	6584
+本末电机资料\motor-driver-examples-main\M0602C\M0602C_SampleCode.ioc	4452
+本末电机资料\motor-driver-examples-main\M0602C\Makefile	5095
+本末电机资料\motor-driver-examples-main\M0602C\README.md	3999
+本末电机资料\motor-driver-examples-main\M0602C\startup_stm32f103xb.s	9896
+本末电机资料\motor-driver-examples-main\M0602C\STM32F103C8Tx_FLASH.ld	5731
+本末电机资料\motor-driver-examples-main\M0602C\Core\Inc\gpio.h	2145
+本末电机资料\motor-driver-examples-main\M0602C\Core\Inc\main.h	1933
+本末电机资料\motor-driver-examples-main\M0602C\Core\Inc\stm32f1xx_hal_conf.h	15336
+本末电机资料\motor-driver-examples-main\M0602C\Core\Inc\stm32f1xx_it.h	1890
+本末电机资料\motor-driver-examples-main\M0602C\Core\Inc\usart.h	2155
+本末电机资料\motor-driver-examples-main\M0602C\Core\Src\gpio.c	3205
+本末电机资料\motor-driver-examples-main\M0602C\Core\Src\main.c	6562
+本末电机资料\motor-driver-examples-main\M0602C\Core\Src\stm32f1xx_hal_msp.c	2235
+本末电机资料\motor-driver-examples-main\M0602C\Core\Src\stm32f1xx_it.c	5521
+本末电机资料\motor-driver-examples-main\M0602C\Core\Src\system_stm32f1xx.c	14751
+本末电机资料\motor-driver-examples-main\M0602C\Core\Src\usart.c	6525
+本末电机资料\motor-driver-examples-main\M1502A\.DS_Store	6148
+本末电机资料\motor-driver-examples-main\M1502A\.mxproject	6953
+本末电机资料\motor-driver-examples-main\M1502A\keilkilll.bat	372
+本末电机资料\motor-driver-examples-main\M1502A\M1502A_SampleCode.ioc	4771
+本末电机资料\motor-driver-examples-main\M1502A\Makefile	5164
+本末电机资料\motor-driver-examples-main\M1502A\README.md	8705
+本末电机资料\motor-driver-examples-main\M1502A\startup_stm32f103xb.s	9896
+本末电机资料\motor-driver-examples-main\M1502A\STM32F103C8Tx_FLASH.ld	5731
+本末电机资料\motor-driver-examples-main\M1502A\Core\Inc\can.h	1545
+本末电机资料\motor-driver-examples-main\M1502A\Core\Inc\gpio.h	2194
+本末电机资料\motor-driver-examples-main\M1502A\Core\Inc\i2c.h	1293
+本末电机资料\motor-driver-examples-main\M1502A\Core\Inc\main.h	2582
+本末电机资料\motor-driver-examples-main\M1502A\Core\Inc\stm32f1xx_hal_conf.h	15329
+本末电机资料\motor-driver-examples-main\M1502A\Core\Inc\stm32f1xx_it.h	1931
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\can.c	5445
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\gpio.c	2867
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\i2c.c	2840
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\main.c	10026
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\stm32f1xx_hal_msp.c	2235
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\stm32f1xx_it.c	5859
+本末电机资料\motor-driver-examples-main\M1502A\Core\Src\system_stm32f1xx.c	14751
+本末电机资料\P1010A_111资料\1、3D模型\CP.BM.000081-P1010A-111 减速电机（外发）.STEP	27745402
+本末电机资料\P1010A_111资料\2、产品规格书\P1010A_111 电机规格书 V2.2 24.5.13.pdf	4392661
+本末电机资料\P1010A_111资料\3、使用参考资料\P1010A电机使用参考_20240611.pdf	1414894
+本末电机资料\P1010A_111资料\3、使用参考资料\P1010A电机快速使用步骤_20240423.pdf	518872
+本末电机资料\P1010A_111资料\3、使用参考资料\P1010_Code.zip	19195272
+本末电机资料\P1010B_111+M1505A_222资料0607\M1505A_222资料0524\1、3D模型\M1505A_222 外形图模型_外发.STEP	37509311
+本末电机资料\P1010B_111+M1505A_222资料0607\M1505A_222资料0524\2、产品规格书\M1505A_222电机规格书 - V1.2 24.5.24.pdf	1793749
+本末电机资料\P1010B_111+M1505A_222资料0607\M1505A_222资料0524\3、使用参考资料\M1505A&B电机使用参考_20240529.pdf	2393308
+本末电机资料\P1010B_111+M1505A_222资料0607\M1505A_222资料0524\3、使用参考资料\M1505A&B电机快速使用步骤_20240529.pdf	1264343
+本末电机资料\P1010B_111+M1505A_222资料0607\P1010B_111资料0524\1、3D模型\CP.BM.000081-P1010B-111 减速电机（外发）-.STEP	27083254
+本末电机资料\P1010B_111+M1505A_222资料0607\P1010B_111资料0524\2、产品规格书\P1010B_111 电机规格书 V1.2 0924.pdf	1999974
+本末电机资料\P1010B_111+M1505A_222资料0607\P1010B_111资料0524\3、使用参考资料\P1010B电机使用参考_20240514.pdf	1800188
+本末电机资料\P1010B_111+M1505A_222资料0607\P1010B_111资料0524\3、使用参考资料\P1010B电机快速使用步骤_20240514.pdf	519766
+本末电机资料\P1010B_111+M1505A_222资料0607\P1010B_111资料0524\3、使用参考资料\P1010_Code.zip	19195272
+本末电机资料\P1010B_111资料0524\1、3D模型\CP.BM.000081-P1010B-111 减速电机（外发）-.STEP	27083254
+本末电机资料\P1010B_111资料0524\2、产品规格书\P1010B_111 电机规格书 V1.2 0924.pdf	1999974
+本末电机资料\P1010B_111资料0524\3、使用参考资料\P1010B电机使用参考_20240514.pdf	1800188
+本末电机资料\P1010B_111资料0524\3、使用参考资料\P1010B电机快速使用步骤_20240514.pdf	519766
+本末电机资料\P1010B_111资料0524\3、使用参考资料\P1010_Code.zip	19195272
+本末电机资料\模拟器基座电机资料\18Nm外形.STEP	28903983
+本末电机资料\模拟器基座电机资料\GXDM-123 系列赛车模拟器基座电机规格书--20240726.pdf	896218
+本末电机资料\电机控制板资料0805\DebugCard_V2.1_位号.pdf	43919
+本末电机资料\电机控制板资料0805\DebugCard_V2.1_原理图.pdf	1675844
+本末电机资料\电机控制板资料0805\代码开源仓库地址.txt	38
+本末电机资料\电机控制板资料0805\电机控制配件板使用手册.pdf	1625384

@@ -1,0 +1,33 @@
+# 构建产物与本地文件（不入库）
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 打包输出
+02_上位机/发布/
+03_工具脚本/构建上位机exe/innosetup/
+03_工具脚本/构建上位机exe/_venv/
+03_工具脚本/构建上位机exe/.build/
+03_工具脚本/构建上位机exe/.pyinstaller/
+03_工具脚本/构建上位机exe/.tmp/
+03_工具脚本/构建上位机exe/安装包.iss.bak
+02_上位机/本末M6上位机.exe
+
+# 固件与内嵌固件模块（厂商资产，不入库）
+04_固件/*.bin
+04_固件/*.hex
+02_上位机/m6_fwdata.py
+
+# 证书私钥
+*.pfx
+*.cer
+*.key
+*.pem
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
